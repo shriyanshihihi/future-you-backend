@@ -1,12 +1,10 @@
 from flask import Flask, request, jsonify
 from flask_cors import CORS
 import os
-from dotenv import load_dotenv
 from groq import Groq
 
 from prompt import generate_prompt
 
-load_dotenv()
 
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 
